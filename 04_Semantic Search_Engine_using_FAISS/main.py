@@ -7,7 +7,9 @@ print("Loading embedding model...")
 
 model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
-# 2. Create a collection of documents
+print("Model loaded successfully!")
+
+# 2. Create documents
 documents = [
     "Python is a popular programming language.",
     "Artificial intelligence enables machines to learn.",
@@ -17,69 +19,76 @@ documents = [
     "Natural language processing helps computers understand human language."
 ]
 
-# 3. Generate embeddings for documents
-print("Generating document embeddings...")
+# 3. Generate document embeddings
+print("\nGenerating document embeddings...")
 
 embeddings = model.encode(
     documents,
+    convert_to_numpy=True,
     normalize_embeddings=True
 )
 
-# Convert embeddings into NumPy float32 array
-embeddings = np.array(embeddings, dtype="float32")
+# Convert to FAISS-compatible format
+embeddings = np.ascontiguousarray(embeddings, dtype=np.float32)
+
+print("Embedding shape:", embeddings.shape)
 
 # 4. Create FAISS index
 dimension = embeddings.shape[1]
 
 index = faiss.IndexFlatIP(dimension)
 
-# 5. Add document embeddings to FAISS
+# 5. Store embeddings in FAISS
 index.add(embeddings)
 
 print("\nSemantic Search Engine is ready!")
+print("Total documents:", index.ntotal)
 
-# 6. Search function
+
+# 6. Semantic search function
 def semantic_search(query, top_k=3):
 
-    # Generate embedding for user query
+    if not query.strip():
+        print("Please enter a valid query.")
+        return
+
+    # Convert query into embedding
     query_embedding = model.encode(
         [query],
+        convert_to_numpy=True,
         normalize_embeddings=True
     )
 
-    query_embedding = np.array(
+    query_embedding = np.ascontiguousarray(
         query_embedding,
-        dtype="float32"
+        dtype=np.float32
     )
 
-    # Search in FAISS
-    scores, indices = index.search(query_embedding, top_k)
+    # Search FAISS index
+    scores, indices = index.search(query_embedding, min(top_k, len(documents)))
 
-    # Display results
     print("\nSearch Query:", query)
     print("\nTop Matching Results:")
 
     for rank, (score, idx) in enumerate(
         zip(scores[0], indices[0]), start=1
     ):
+
         if idx == -1:
             continue
 
-        print(f"\n{rank}. {documents[idx]}")
+        print(f"\nRank: {rank}")
+        print("Document:", documents[idx])
         print(f"Similarity Score: {score:.4f}")
 
 
-# 7. Get user input
+# 7. User interaction
 while True:
 
     query = input("\nEnter your search query (or type 'exit'): ")
 
-    if query.lower() == "exit":
-        print("Search engine closed.")
+    if query.lower().strip() == "exit":
+        print("Search engine closed!")
         break
-
-    if not query.strip():
-        print("Please enter a valid query.")
-        continue
 
     semantic_search(query)
