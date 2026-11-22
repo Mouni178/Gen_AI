@@ -80,8 +80,6 @@ def semantic_search(query, top_k=3):
         print(f"\nRank: {rank}")
         print("Document:", documents[idx])
         print(f"Similarity Score: {score:.4f}")
-
-
 # 7. User interaction
 while True:
 
