@@ -1,0 +1,110 @@
+# Fact Verification System
+
+## Overview
+The Fact Verification System is a Python-based application designed to verify factual claims using reliable sources and supporting evidence. It analyzes input claims, retrieves relevant information, evaluates evidence, and generates structured verification results.
+
+## Objective
+The objective of this project is to build a system that can automatically assess the credibility of claims and determine whether they are supported, refuted, or lack sufficient evidence.
+
+## Key Features
+- Accepts multiple factual claims as input.
+- Retrieves relevant information from external sources.
+- Evaluates evidence against each claim.
+- Generates verification verdicts.
+- Assigns confidence scores to verification results.
+- Identifies supporting sources.
+- Produces structured JSON output.
+
+## Technologies Used
+- Python
+- Natural Language Processing (NLP)
+- Information Retrieval
+- JSON
+- Web Sources and Evidence Evaluation
+
+## Input
+The system accepts claims in JSON format.
+
+## Output
+For each claim, the system generates:
+- Claim ID
+- Verification verdict
+- Confidence score
+- Primary source
+- Reasoning
+
+## Example Output
+
+```json
+{
+  "claim_id": "c-01",
+  "verdict": "supported",
+  "confidence": 0.99,
+  "primary_source": "https://example.com",
+  "reasoning": "The retrieved evidence supports the given claim."
+}
+```
+
+## How It Works
+
+1. **Claim Processing:** Reads and processes claims from the input JSON file.
+2. **Evidence Retrieval:** Searches for relevant information from available sources.
+3. **Evidence Evaluation:** Compares retrieved evidence with the original claim.
+4. **Verdict Generation:** Determines whether the claim is supported, refuted, or not enough information.
+5. **Result Generation:** Produces structured verification results in JSON format.
+
+## Project Structure
+
+```text
+Fact-Verification-System/
+│
+├── claims.json
+├── main.py
+├── requirements.txt
+├── README.md
+├── src/
+└── results/
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd Fact-Verification-System
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Execution
+
+Run the application:
+
+```bash
+python main.py
+```
+
+## Limitations
+- Verification accuracy depends on the quality and reliability of retrieved sources.
+- Some claims may require additional context.
+- Automated verification does not guarantee absolute factual correctness.
+
+## Future Improvements
+- Integrate multiple reliable information sources.
+- Improve evidence ranking and source credibility evaluation.
+- Enhance claim classification.
+- Add a web-based interface.
+- Improve confidence calibration.
+
+## Author
+Potthalam Mounika
