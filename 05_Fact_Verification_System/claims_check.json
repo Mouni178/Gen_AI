@@ -1,0 +1,5 @@
+{
+  "expected_correct": 28.86,
+  "expected_brier": 0.06913,
+  "how_you_measured": "Expected correct is the sum of the selected-verdict confidence scores across all claims. Expected Brier score is the mean of the per-claim multiclass Brier scores, calculated using 1 - (c^2 + 2*((1-c)/2)^2), where c is the confidence assigned to the selected verdict."
+}
