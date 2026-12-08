@@ -1,0 +1,21 @@
+a_record_id,b_record_id,match_score,in_sample_key,A_name,B_name,A_jurisdiction,B_jurisdiction,A_city,B_city,A_address_line,B_address_line,A_incorporated,B_incorporated,A_registry_ref,B_registry_ref
+A040518,B001496,66.71641791044777,True,Lakeside Imports Pigments Pte Ltd,Fairmont Imports Logistics Pte Ltd,SG,SG,Singapore,,"158 Commerce House, Singapore","158 Commerce House, Singapore",1993-09-19,,A90692321,B90692321
+A036009,B008112,76.66666666666667,True,XANUST AD,Xanust Adhesves AG,DE,DE,,Dusseldorf,"122 Commerce House, Dusseldorf","122 Commerce House, Dusseldorf",,,A53032756,B53032756
+A002427,B013671,82.77777777777779,True,Draust Technologies N.V.,DRAUST TECH NV,NL,NL,Eindhoven,,,"52 Business Park, Eindhoven",,28/11/2004,A89999411,B89999411
+A021085,B039822,83.125,True,Ithoss Brothers Cement KK,Ithoss Brothers Cement Kabushiki Kaisha,JP,JP,,,,"83 Compound, Fukuoka",27/04/2019,,A84854701,B84854701
+A013308,B048432,88.63636363636364,True,Xanzon International Minerals B.V,Xanzon Intl Minerals BV,NL,NL,ROT,Rotterdam,,,07/24/1988,07/24/1988,A42074000,B42074000
+A042021,B039610,63.125,True,Corith United Glass Pte. Ltd.,Hiraith Brothers Technologies PTE. LTD.,SG,SG,,Singapore,"109 Works, Singapore","109 Works, Singapore",1979-04-25,04/25/1979,A22391325,B22391325
+A043483,B035558,49.39393939393939,True,Obsidian Exports Timber Private Limited,Yashuna Overseas Technologies P Ltd,IN,IN,Kolkata,Kolkata,,,07/03/2007,03/07/2007,A41052447,B41052447
+A006289,B025145,55.070422535211264,True,Kritiith  Overseas Pigments Pte Ltd,Haloss International Ceramics Pte Ltd,SG,SG,Singapore,Singapore,,,2016,06/16/2016,A52779532,B52779532
+A049566,B041340,88.63636363636364,True,Varara International Minerals SA,varara intl minerals sa,FR,FR,,,,"362 Tower, Nantes",1956-02-23,,A50715219,B50715219
+A009840,B018693,82.41935483870968,True,Sanjivani Enterprises K.K.,SANJIVANI ENTERPRISES KABUSHIKI KAISHA,JP,JP,,Nagoya,,,,2018,A15559078,B15559078
+A028521,B041217,70.11627906976744,True,Vanguard and S,VANGUARD AND SONS FINANCE PLC,GB,,,Glasgow,"157 Chambers, Glasgow","157 Chambers, Glasgow",2014-12-22,,A95556808,B95556808
+A010862,B038996,34.92063492063492,True,KRITIITH GLOBAL ENGINEERING PRIVATE LIMITED,Yasheen  and Co Seeds Private Limited,IN,,,Ahmedabad,"201 Tower, Ahmedabad",,,6 May 2019,A54869610,B54869610
+A009642,B030851,48.333333333333336,True,Ulmuna and Sons Motors Co Ltd,LORIND EXPORTS FASTENERS CO LTD,JP,,,Osaka,"164 Business Park, Osaka","164 Business Park, Osaka",,,A29840255,B29840255
+A040308,B023061,50.74074074074075,True,Yashith United Capital Private Limited,Draoda Logistics Private Limited,IN,IN,Chennai,Chennai,"29 Chambers, Chennai",,2006,15/04/2006,A31564909,B31564909
+A000930,B034658,43.095238095238095,True,YORAVI INTERNATIONAL ENTERPRISES CORP,Lorind Brothers Glass Corporation,GB,,,Manchester,"266 Works, Manchester","266 Works, Manchester",,12/08/1983,A88648104,B88648104
+A029094,B047562,78.6842105263158,True,Nirayx ImportsEnterprises S.A.,Nirayx Imports Enterprises SA,BR,BR,,Curitiba,,,,,A49951798,B49951798
+A028437,B007410,65.11627906976744,True,Ithan Brothers ,ITHAN BROTHERS METALS PTE. LTD.,SG,,,Singapore,"285 Chambers, Singapore",,,1974,A37353686,B37353686
+A000197,B005421,88.57142857142857,True,Falavi NationalF inance GmbH,Falavi National Finance gmbh,DE,DE,,Hamburg,"164 Phase II, Hamburg","164 Phase II, Hamburg",2016,05/18/2016,A31655446,B31655446
+A015954,B049444,10.0,True,,Draan Metals Incorrporated,US,US,,SEA,"298 Industrial Estate, Seattle","298 Industrial Estate, Seattle",06/28/1987,06/28/1987,A86149908,B86149908
+A018819,B034226,76.66666666666667,True,Corith National Steel N.V.,Corith Natio,NL,NL,Amsterdam,Amsterdam,,,12/08/2008,12/08/2008,A27484354,B27484354
