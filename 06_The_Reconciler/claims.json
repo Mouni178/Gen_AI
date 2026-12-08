@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9817,
+  "expected_recall": 0.4803,
+  "expected_f1": 0.6451,
+  "how_you_measured": "Evaluated predictions against sample_key.csv, which contains all known correct matches for 2,500 sampled A records. Restricted predictions to those 2,500 A records. Obtained 1,234 true positives, 23 false positives, and 1,335 false negatives. Precision, recall, and F1 were calculated from these counts. These are sample evaluation metrics and may differ on unseen data."
+}
